@@ -1,0 +1,7 @@
+Nombre : jaime camilo
+Apellidos : toledo dominguez
+Edad : 22
+Telefono : 9611354536
+Estatura : 1.88
+Genero : Masculino
+
